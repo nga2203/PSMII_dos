@@ -1,0 +1,15 @@
+Câu trả lời đúng cho câu hỏi của bạn là:
+*   **We respect the Scrum accountabilities and the challenges that come with them.** (Chúng ta tôn trọng các trách nhiệm trong Scrum và những thách thức đi kèm với chúng).
+*   **We show respect for people, their experience and their background.** (Chúng ta thể hiện sự tôn trọng đối với con người, kinh nghiệm và nền tảng của họ).
+*   **We show respect for our stakeholders by not wasting resources on building features that will not be used.** (Chúng ta thể hiện sự tôn trọng với các bên liên quan bằng cách không lãng phí nguồn lực vào việc xây dựng các tính năng sẽ không được sử dụng).
+
+**Giải thích chi tiết:**
+
+*   **Tôn trọng con người và nền tảng của họ:** Hướng dẫn Scrum (Scrum Guide) định nghĩa rất rõ ràng về giá trị này: *"Các thành viên Nhóm Scrum tôn trọng lẫn nhau để trở thành những người có năng lực, độc lập và được những người làm việc cùng tôn trọng như vậy"*. Việc tôn trọng kinh nghiệm và chuyên môn là nền tảng cốt lõi để xây dựng tính tự quản và sự tin tưởng.
+*   **Tôn trọng các trách nhiệm (Accountabilities):** Scrum định nghĩa 3 trách nhiệm rõ ràng: Scrum Master, Product Owner và Developers. Tôn trọng có nghĩa là mọi người phải hiểu và tuân thủ ranh giới quyết định của nhau. Ví dụ: tổ chức phải tôn trọng các quyết định của Product Owner và không ai được phép chỉ đạo Developers cách biến các hạng mục thành Phần tăng trưởng (Increment).
+*   **Không lãng phí nguồn lực của các bên liên quan:** Scrum được xây dựng một phần dựa trên tư duy tinh gọn (Lean thinking), tập trung vào việc tạo ra giá trị thiết yếu và loại bỏ lãng phí. Bằng cách tập trung giải quyết đúng vấn đề và không phát triển những thứ vô giá trị, Nhóm Scrum đang tôn trọng sự đầu tư về thời gian, tiền bạc và sự kỳ vọng của các bên liên quan.
+
+**Tại sao các lựa chọn còn lại không chính xác?**
+
+*   **We show respect for the Product Owner by accepting additional Product Backlog items into the Sprint whenever they request it** (Thể hiện sự tôn trọng với PO bằng cách nhận thêm việc vào Sprint bất cứ khi nào họ yêu cầu): Điều này vi phạm quy tắc cốt lõi của Sprint. Trong Sprint, **không có bất kỳ thay đổi nào được phép thực hiện nếu nó gây nguy hiểm cho Mục tiêu Sprint**. Kế hoạch trong Sprint (Sprint Backlog) thuộc toàn quyền quyết định và quản lý của Developers. Nếu có phát sinh, họ thương lượng lại với PO chứ không phải nhắm mắt chấp nhận mọi yêu cầu.
+*   **We show respect for stakeholders by accepting change at any time** (Thể hiện sự tôn trọng với các bên liên quan bằng cách chấp nhận thay đổi vào bất kỳ lúc nào): Mặc dù Scrum rất linh hoạt trong việc thích ứng, nhưng thay đổi không thể diễn ra vô tổ chức "vào bất kỳ lúc nào". Những thay đổi từ các bên liên quan bắt buộc phải thông qua Product Owner (để ưu tiên trong Product Backlog). Việc tùy tiện thay đổi giữa Sprint có thể phá vỡ Mục tiêu Sprint và làm mất đi sự tập trung (Focus) cũng như tính minh bạch của nhóm.

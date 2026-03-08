@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Docs</title>
+
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    display:flex;
+    height:100vh;
+}
+
+#sidebar{
+    width:280px;
+    background:#f5f5f5;
+    border-right:1px solid #ddd;
+    overflow:auto;
+    padding:15px;
+}
+
+#content{
+    flex:1;
+    padding:40px;
+    overflow:auto;
+}
+
+.file{
+    cursor:pointer;
+    padding:4px 0;
+    color:#0366d6;
+}
+
+.file:hover{
+    text-decoration:underline;
+}
+
+.folder{
+    font-weight:bold;
+    margin-top:10px;
+}
+
+pre{
+    background:#f6f8fa;
+    padding:12px;
+    overflow:auto;
+}
+
+code{
+    background:#eee;
+    padding:2px 4px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="sidebar">
+<h3>Documents</h3>
+<div id="tree"></div>
+</div>
+
+<div id="content">
+<h2>Welcome</h2>
+<p>Select a document.</p>
+</div>
+
+<script>
+
+const base = "/documents"
+
+
+
+async function loadFiles(){
+
+    const res = await fetch(base + "/files.json")
+    const files = await res.json()
+
+    const tree = {}
+
+    files.forEach(path => {
+
+        const parts = path.split("/")
+        let current = tree
+
+        parts.forEach((p,i)=>{
+
+            if(i === parts.length - 1){
+
+                current[p] = path
+
+            }else{
+
+                current[p] = current[p] || {}
+                current = current[p]
+
+            }
+
+        })
+
+    })
+
+    render(tree, document.getElementById("tree"))
+
+}
+
+
+
+function render(obj, container){
+
+    Object.keys(obj).forEach(key => {
+
+        const val = obj[key]
+
+        if(typeof val === "string"){
+
+            const div = document.createElement("div")
+            div.className = "file"
+            div.innerText = "📄 " + key
+
+            div.onclick = () => {
+                location.hash = "#/" + val
+            }
+
+            container.appendChild(div)
+
+        }else{
+
+            const folder = document.createElement("div")
+            folder.className = "folder"
+            folder.innerText = "📁 " + key
+
+            container.appendChild(folder)
+
+            const child = document.createElement("div")
+            child.style.marginLeft = "12px"
+
+            container.appendChild(child)
+
+            render(val, child)
+
+        }
+
+    })
+
+}
+
+
+
+async function loadFromURL(){
+
+    const hash = location.hash
+
+    if(!hash) return
+
+    const file = hash.replace("#/","")
+
+    if(!file.endsWith(".md")) return
+
+    const res = await fetch(base + "/" + file)
+
+    if(!res.ok) return
+
+    const md = await res.text()
+
+    document.getElementById("content").innerHTML =
+        marked.parse(md)
+
+}
+
+
+
+window.addEventListener("hashchange", loadFromURL)
+
+
+
+loadFiles()
+loadFromURL()
+
+</script>
+
+</body>
+</html>

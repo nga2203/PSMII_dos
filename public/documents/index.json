@@ -1,0 +1,23 @@
+[
+  {
+    "type": "file",
+    "name": "de1.md",
+    "path": "/documents/de1.md"
+  },
+  {
+    "type": "file",
+    "name": "api.md",
+    "path": "/documents/api.md"
+  },
+  {
+    "type": "folder",
+    "name": "ai",
+    "children": [
+      {
+        "type": "file",
+        "name": "deepfake.md",
+        "path": "/documents/ai/deepfake.md"
+      }
+    ]
+  }
+]
